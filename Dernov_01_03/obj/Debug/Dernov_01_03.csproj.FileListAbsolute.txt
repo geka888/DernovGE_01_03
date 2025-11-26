@@ -1,0 +1,10 @@
+C:\DernovGE_01_03\Dernov_01_03\bin\Debug\Dernov_01_03.exe.config
+C:\DernovGE_01_03\Dernov_01_03\bin\Debug\Dernov_01_03.exe
+C:\DernovGE_01_03\Dernov_01_03\bin\Debug\Dernov_01_03.pdb
+C:\DernovGE_01_03\Dernov_01_03\obj\Debug\Dernov_01_03.csproj.AssemblyReference.cache
+C:\DernovGE_01_03\Dernov_01_03\obj\Debug\Dernov_01_03.Form1.resources
+C:\DernovGE_01_03\Dernov_01_03\obj\Debug\Dernov_01_03.Properties.Resources.resources
+C:\DernovGE_01_03\Dernov_01_03\obj\Debug\Dernov_01_03.csproj.GenerateResource.cache
+C:\DernovGE_01_03\Dernov_01_03\obj\Debug\Dernov_01_03.csproj.CoreCompileInputs.cache
+C:\DernovGE_01_03\Dernov_01_03\obj\Debug\Dernov_01_03.exe
+C:\DernovGE_01_03\Dernov_01_03\obj\Debug\Dernov_01_03.pdb

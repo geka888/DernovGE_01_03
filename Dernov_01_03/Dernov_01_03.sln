@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.33214.272
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Dernov_01_03", "Dernov_01_03.csproj", "{856CF4ED-78B7-4A86-A33A-B0546E7CCF00}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestMobileOperator", "..\TestMobileOperator\TestMobileOperator.csproj", "{76D127C1-93AB-4DE4-828F-90AB96DF2BF5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{856CF4ED-78B7-4A86-A33A-B0546E7CCF00}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{856CF4ED-78B7-4A86-A33A-B0546E7CCF00}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{856CF4ED-78B7-4A86-A33A-B0546E7CCF00}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{856CF4ED-78B7-4A86-A33A-B0546E7CCF00}.Release|Any CPU.Build.0 = Release|Any CPU
+		{76D127C1-93AB-4DE4-828F-90AB96DF2BF5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{76D127C1-93AB-4DE4-828F-90AB96DF2BF5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{76D127C1-93AB-4DE4-828F-90AB96DF2BF5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{76D127C1-93AB-4DE4-828F-90AB96DF2BF5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {205AC2E5-D525-4203-A158-5E346F01454E}
+	EndGlobalSection
+EndGlobal
